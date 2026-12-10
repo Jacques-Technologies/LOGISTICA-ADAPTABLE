@@ -54954,7 +54954,7 @@
       "id": "e0NlN",
       "x": 11609,
       "y": 11060,
-      "name": "Panel - Detalle de factura",
+      "name": "Panel - Detalle de factura con Origen CARGA MASIVA",
       "width": "fill_container(900)",
       "fill": "$White",
       "layout": "vertical",
@@ -61741,7 +61741,7 @@
       "id": "phYbH",
       "x": 10090,
       "y": 11060,
-      "name": "Parcialmente procesada Card",
+      "name": "Parcialmente procesada con motivos Card",
       "fill": "$White",
       "cornerRadius": 12,
       "effect": {
@@ -61829,20 +61829,335 @@
               "fontFamily": "Inter",
               "fontSize": 14,
               "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "bFQbF",
+          "name": "Frame 2109",
+          "width": 1180,
+          "layout": "vertical",
+          "gap": 10,
+          "children": [
+            {
+              "type": "frame",
+              "id": "xnNUf",
+              "name": "tags",
+              "width": "fill_container",
+              "gap": 10,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "WpM3y",
+                  "name": "Success Body",
+                  "fill": "$Dark Text",
+                  "textGrowth": "fixed-width",
+                  "width": 190,
+                  "content": "No procesadas por motivo: ",
+                  "lineHeight": 1.5,
+                  "textAlign": "center",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "Q6V2n",
+                  "name": "Status Tag",
+                  "fill": "#1063b018",
+                  "cornerRadius": 20,
+                  "gap": 6,
+                  "padding": [
+                    8,
+                    10
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "MQPzZ",
+                      "name": "L",
+                      "fill": "#1063b0ff",
+                      "content": "X Duplicada en el archivo",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "mibDJ",
+                  "name": "Status Tag",
+                  "fill": "#a300f518",
+                  "cornerRadius": 20,
+                  "gap": 6,
+                  "padding": [
+                    8,
+                    10
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "AQVdk",
+                      "name": "L",
+                      "fill": "#a300f5ff",
+                      "content": "X UUID repetido",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "NQheK",
+                  "name": "Status Tag",
+                  "fill": "$Dark Text",
+                  "cornerRadius": 20,
+                  "gap": 6,
+                  "padding": [
+                    8,
+                    10
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "X6Lgh",
+                      "name": "L",
+                      "fill": "$White",
+                      "content": "X Factura cancelada",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "qiosL",
+                  "name": "Status Tag",
+                  "fill": "#c7181817",
+                  "cornerRadius": 20,
+                  "gap": 6,
+                  "padding": [
+                    8,
+                    10
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "U51F9",
+                      "name": "L",
+                      "fill": "$Negativo",
+                      "content": "X Código de cliente no existe",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "e59YI",
+                  "name": "Status Tag",
+                  "fill": "#f58a0018",
+                  "cornerRadius": 20,
+                  "gap": 6,
+                  "padding": [
+                    8,
+                    10
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "HuvOL",
+                      "name": "L",
+                      "fill": "#f58a00",
+                      "content": "X Falta código de cliente",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "QSzAD",
+                  "name": "Status Tag",
+                  "fill": "#c7a00417",
+                  "cornerRadius": 20,
+                  "gap": 6,
+                  "padding": [
+                    8,
+                    10
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "T8KQp",
+                      "name": "L",
+                      "fill": "#c7a004",
+                      "content": "X Folio ya existe",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "600"
+                    }
+                  ]
+                }
+              ]
             },
             {
-              "type": "text",
-              "id": "LDdsf",
-              "name": "Success Body",
-              "fill": "$Negativo",
-              "textGrowth": "fixed-width",
+              "type": "frame",
+              "id": "WsDB3",
+              "name": "tags",
               "width": "fill_container",
-              "content": "Respuesta del error: FA-2026-0001 a FA-2026-0008 ya han sido subidas, los folios ya existen. FA-2026-0009 no coinciden los montos. FA-2026-0010 es una factura duplicada.",
-              "lineHeight": 1.5,
-              "textAlign": "center",
-              "fontFamily": "Inter",
-              "fontSize": 14,
-              "fontWeight": "normal"
+              "gap": 10,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "EVeal",
+                  "name": "Status Tag",
+                  "fill": "#c4277318",
+                  "cornerRadius": 20,
+                  "gap": 6,
+                  "padding": [
+                    8,
+                    10
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "g52Un",
+                      "name": "L",
+                      "fill": "#c42773ff",
+                      "content": "X El folio está vacío o no es un número válido",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "BKFQr",
+                  "name": "Status Tag",
+                  "fill": "#007ef518",
+                  "cornerRadius": 20,
+                  "gap": 6,
+                  "padding": [
+                    8,
+                    10
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "j8zeoI",
+                      "name": "L",
+                      "fill": "#007ef5ff",
+                      "content": "X EL Neto está vacío o no es un monto mayor a $0.00",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "AHK1I",
+                  "name": "Status Tag",
+                  "fill": "#128e0418",
+                  "cornerRadius": 20,
+                  "gap": 6,
+                  "padding": [
+                    8,
+                    10
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "pbMVp",
+                      "name": "L",
+                      "fill": "#128f04ff",
+                      "content": "X La fecha de registro está vacía o no es válida",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "dOz7H",
+                  "name": "Status Tag",
+                  "fill": "#06888f18",
+                  "cornerRadius": 20,
+                  "gap": 6,
+                  "padding": [
+                    8,
+                    10
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "Sz35y",
+                      "name": "L",
+                      "fill": "#06888fff",
+                      "content": "X La Referencia (Concepto) está vacía",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "600"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "dkdV0",
+              "name": "tags",
+              "width": "fill_container",
+              "gap": 10,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "BFkx2",
+                  "name": "Status Tag",
+                  "fill": "#d9d9d965",
+                  "cornerRadius": 20,
+                  "gap": 6,
+                  "padding": [
+                    8,
+                    10
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "ZPsPx",
+                      "name": "L",
+                      "fill": "$Gray Dark",
+                      "content": "X La fecha de vencimiento no es válida",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "600"
+                    }
+                  ]
+                }
+              ]
             }
           ]
         },
@@ -61866,7 +62181,7 @@
                   "type": "frame",
                   "id": "rPlx8",
                   "name": "TH_FECHA",
-                  "width": 120,
+                  "width": 50,
                   "height": "fill_container",
                   "padding": [
                     0,
@@ -61879,7 +62194,7 @@
                       "id": "AEsGu",
                       "name": "L",
                       "fill": "$Gray Dark",
-                      "content": "FECHA REG.",
+                      "content": "FILA",
                       "fontFamily": "Inter",
                       "fontSize": 11,
                       "fontWeight": "600"
@@ -61928,6 +62243,30 @@
                       "name": "L",
                       "fill": "$Gray Dark",
                       "content": "NO. SERIE",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "vmeJy",
+                  "name": "TH_FECHA",
+                  "width": 100,
+                  "height": "fill_container",
+                  "padding": [
+                    0,
+                    6
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "q9KcT",
+                      "name": "L",
+                      "fill": "$Gray Dark",
+                      "content": "COD. CLIENTE",
                       "fontFamily": "Inter",
                       "fontSize": 11,
                       "fontWeight": "600"
@@ -62009,62 +62348,188 @@
                 },
                 {
                   "type": "frame",
-                  "id": "Y4gI6v",
-                  "name": "TH_MONTO",
-                  "width": 100,
-                  "height": "fill_container",
-                  "padding": [
-                    0,
-                    6
-                  ],
-                  "justifyContent": "end",
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "pEBK7",
-                      "name": "L",
-                      "fill": "$Gray Dark",
-                      "content": "IVA",
-                      "fontFamily": "Inter",
-                      "fontSize": 11,
-                      "fontWeight": "600"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "u3HwR",
-                  "name": "TH_MONTO",
-                  "width": 120,
-                  "height": "fill_container",
-                  "padding": [
-                    0,
-                    6
-                  ],
-                  "justifyContent": "end",
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "KzYiF",
-                      "name": "L",
-                      "fill": "$Gray Dark",
-                      "content": "TOTAL",
-                      "fontFamily": "Inter",
-                      "fontSize": 11,
-                      "fontWeight": "600"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "epb6D",
+                  "id": "lr18E",
                   "name": "TH_REGISTRADO POR",
-                  "width": 100,
+                  "width": 350,
                   "height": "fill_container",
                   "padding": [
                     0,
+                    6
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "yJ56F",
+                      "name": "L",
+                      "fill": "$Gray Dark",
+                      "content": "MOTIVO",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "600"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "lYfBR",
+              "name": "AR 10/06/2026",
+              "width": "fill_container",
+              "stroke": "$Gray Light",
+              "strokeWidth": {
+                "bottom": 1
+              },
+              "strokeAlignment": "inner",
+              "strokeLinejoin": "round",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "kqMNV",
+                  "name": "C Fecha",
+                  "width": 50,
+                  "padding": [
+                    8,
+                    6
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "f1sQA8",
+                      "name": "V",
+                      "fill": "$Dark Text",
+                      "content": "10",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "qXnSf",
+                  "name": "C Fecha",
+                  "width": 100,
+                  "padding": [
+                    8,
+                    6
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "IPZy2",
+                      "name": "V",
+                      "fill": "$Dark Text",
+                      "content": "FA-2026-0001",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "uIkB5",
+                  "name": "C Fecha",
+                  "width": 100,
+                  "padding": [
+                    8,
+                    6
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "FevLE",
+                      "name": "V",
+                      "fill": "$Dark Text",
+                      "content": "A",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "dENkX",
+                  "name": "C Fecha",
+                  "width": 100,
+                  "padding": [
+                    8,
+                    6
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "S7a72",
+                      "name": "V",
+                      "fill": "$Dark Text",
+                      "content": "TEST",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "p2636L",
+                  "name": "C User",
+                  "width": 200,
+                  "padding": [
+                    8,
+                    6
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "VMats",
+                      "name": "V",
+                      "fill": "$Gray Dark",
+                      "content": "Distribuidora Norte SA",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "edX0J",
+                  "name": "C User",
+                  "width": 180,
+                  "padding": [
+                    8,
+                    6
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "oHsmR",
+                      "name": "V",
+                      "fill": "$Gray Dark",
+                      "content": "Envíos Junio",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "TeAjb",
+                  "name": "C User",
+                  "width": 100,
+                  "padding": [
+                    8,
                     6
                   ],
                   "justifyContent": "end",
@@ -62072,24 +62537,214 @@
                   "children": [
                     {
                       "type": "text",
-                      "id": "IUOw0",
-                      "name": "L",
+                      "id": "O8yhN",
+                      "name": "V",
                       "fill": "$Gray Dark",
-                      "content": "PAGADO",
+                      "content": "$18,450.00",
                       "fontFamily": "Inter",
-                      "fontSize": 11,
-                      "fontWeight": "600"
+                      "fontSize": 13,
+                      "fontWeight": "normal"
                     }
                   ]
                 },
                 {
                   "type": "frame",
-                  "id": "RtfQp",
-                  "name": "TH_REGISTRADO POR",
-                  "width": 100,
-                  "height": "fill_container",
+                  "id": "YmkLQ",
+                  "name": "C User",
+                  "width": 350,
                   "padding": [
-                    0,
+                    8,
+                    6
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "aJoJO",
+                      "name": "Status Tag",
+                      "fill": "#1063b018",
+                      "cornerRadius": 20,
+                      "gap": 6,
+                      "padding": [
+                        8,
+                        10
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "i6nx7L",
+                          "name": "L",
+                          "fill": "#1063b0ff",
+                          "content": "X Duplicada en el archivo",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "sz2sq",
+              "name": "AR 10/06/2026",
+              "width": "fill_container",
+              "stroke": "$Gray Light",
+              "strokeWidth": {
+                "bottom": 1
+              },
+              "strokeAlignment": "inner",
+              "strokeLinejoin": "round",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "e9NNw",
+                  "name": "C Fecha",
+                  "width": 50,
+                  "padding": [
+                    8,
+                    6
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "TIl2k",
+                      "name": "V",
+                      "fill": "$Dark Text",
+                      "content": "12",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "v6Vfo",
+                  "name": "C Fecha",
+                  "width": 100,
+                  "padding": [
+                    8,
+                    6
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "MLql6",
+                      "name": "V",
+                      "fill": "$Dark Text",
+                      "content": "FA-2026-0001",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "WaVMS",
+                  "name": "C Fecha",
+                  "width": 100,
+                  "padding": [
+                    8,
+                    6
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "IvuQY",
+                      "name": "V",
+                      "fill": "$Dark Text",
+                      "content": "A",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "bpJ9L",
+                  "name": "C Fecha",
+                  "width": 100,
+                  "padding": [
+                    8,
+                    6
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "qJnDt",
+                      "name": "V",
+                      "fill": "$Dark Text",
+                      "content": "TEST",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Y0Lj57",
+                  "name": "C User",
+                  "width": 200,
+                  "padding": [
+                    8,
+                    6
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "bZqaX",
+                      "name": "V",
+                      "fill": "$Gray Dark",
+                      "content": "Distribuidora Norte SA",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "EixNV",
+                  "name": "C User",
+                  "width": 180,
+                  "padding": [
+                    8,
+                    6
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "NSOB6",
+                      "name": "V",
+                      "fill": "$Gray Dark",
+                      "content": "Envíos Junio",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "CK2hi",
+                  "name": "C User",
+                  "width": 100,
+                  "padding": [
+                    8,
                     6
                   ],
                   "justifyContent": "end",
@@ -62097,36 +62752,1556 @@
                   "children": [
                     {
                       "type": "text",
-                      "id": "KtZb6",
-                      "name": "L",
+                      "id": "NrzKA",
+                      "name": "V",
                       "fill": "$Gray Dark",
-                      "content": "RESTANTE",
+                      "content": "$18,450.00",
                       "fontFamily": "Inter",
-                      "fontSize": 11,
-                      "fontWeight": "600"
+                      "fontSize": 13,
+                      "fontWeight": "normal"
                     }
                   ]
                 },
                 {
                   "type": "frame",
-                  "id": "qbBtB",
-                  "name": "TH_FECHA",
-                  "height": "fill_container",
+                  "id": "Q8HG5",
+                  "name": "C User",
+                  "width": 350,
                   "padding": [
-                    0,
+                    8,
+                    6
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "uF1dK",
+                      "name": "Status Tag",
+                      "fill": "#a300f518",
+                      "cornerRadius": 20,
+                      "gap": 6,
+                      "padding": [
+                        8,
+                        10
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "Y3LJd",
+                          "name": "L",
+                          "fill": "#a300f5ff",
+                          "content": "X UUID repetido",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "R7opGc",
+              "name": "AR 10/06/2026",
+              "width": "fill_container",
+              "stroke": "$Gray Light",
+              "strokeWidth": {
+                "bottom": 1
+              },
+              "strokeAlignment": "inner",
+              "strokeLinejoin": "round",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "eK7wH",
+                  "name": "C Fecha",
+                  "width": 50,
+                  "padding": [
+                    8,
                     6
                   ],
                   "alignItems": "center",
                   "children": [
                     {
                       "type": "text",
-                      "id": "Z4WYkG",
-                      "name": "L",
-                      "fill": "$Gray Dark",
-                      "content": "LÍMITE DE PAGO.",
+                      "id": "T1bYs",
+                      "name": "V",
+                      "fill": "$Dark Text",
+                      "content": "13",
                       "fontFamily": "Inter",
-                      "fontSize": 11,
-                      "fontWeight": "600"
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "ZKRCz",
+                  "name": "C Fecha",
+                  "width": 100,
+                  "padding": [
+                    8,
+                    6
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "G7CU9a",
+                      "name": "V",
+                      "fill": "$Dark Text",
+                      "content": "FA-2026-0001",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "R7N2Uc",
+                  "name": "C Fecha",
+                  "width": 100,
+                  "padding": [
+                    8,
+                    6
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "GmxuM",
+                      "name": "V",
+                      "fill": "$Dark Text",
+                      "content": "A",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "C3AhC",
+                  "name": "C Fecha",
+                  "width": 100,
+                  "padding": [
+                    8,
+                    6
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "LiBam",
+                      "name": "V",
+                      "fill": "$Dark Text",
+                      "content": "TEST",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "x4ZMmu",
+                  "name": "C User",
+                  "width": 200,
+                  "padding": [
+                    8,
+                    6
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "hNJGI",
+                      "name": "V",
+                      "fill": "$Gray Dark",
+                      "content": "Distribuidora Norte SA",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "gsahP",
+                  "name": "C User",
+                  "width": 180,
+                  "padding": [
+                    8,
+                    6
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "EbBCa",
+                      "name": "V",
+                      "fill": "$Gray Dark",
+                      "content": "Envíos Junio",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Rf1mA",
+                  "name": "C User",
+                  "width": 100,
+                  "padding": [
+                    8,
+                    6
+                  ],
+                  "justifyContent": "end",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "Npzo3",
+                      "name": "V",
+                      "fill": "$Gray Dark",
+                      "content": "$18,450.00",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "kxxJU",
+                  "name": "C User",
+                  "width": 350,
+                  "padding": [
+                    8,
+                    6
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "KrfV2",
+                      "name": "Status Tag",
+                      "fill": "$Dark Text",
+                      "cornerRadius": 20,
+                      "gap": 6,
+                      "padding": [
+                        8,
+                        10
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "NuZhe",
+                          "name": "L",
+                          "fill": "$White",
+                          "content": "X Factura cancelada",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "B2AqbK",
+              "name": "AR 10/06/2026",
+              "width": "fill_container",
+              "stroke": "$Gray Light",
+              "strokeWidth": {
+                "bottom": 1
+              },
+              "strokeAlignment": "inner",
+              "strokeLinejoin": "round",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "r3OUh",
+                  "name": "C Fecha",
+                  "width": 50,
+                  "padding": [
+                    8,
+                    6
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "C5reY",
+                      "name": "V",
+                      "fill": "$Dark Text",
+                      "content": "20",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "cEsJk",
+                  "name": "C Fecha",
+                  "width": 100,
+                  "padding": [
+                    8,
+                    6
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "gKOTV",
+                      "name": "V",
+                      "fill": "$Dark Text",
+                      "content": "FA-2026-0001",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Y7010",
+                  "name": "C Fecha",
+                  "width": 100,
+                  "padding": [
+                    8,
+                    6
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "Q0Z1QF",
+                      "name": "V",
+                      "fill": "$Dark Text",
+                      "content": "A",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "LJCYs",
+                  "name": "C Fecha",
+                  "width": 100,
+                  "padding": [
+                    8,
+                    6
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "n1h199",
+                      "name": "V",
+                      "fill": "$Dark Text",
+                      "content": "NOEXISTE1",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "lNxGt",
+                  "name": "C User",
+                  "width": 200,
+                  "padding": [
+                    8,
+                    6
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "U9oR3",
+                      "name": "V",
+                      "fill": "$Gray Dark",
+                      "content": "Distribuidora Norte SA",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "N92Zn",
+                  "name": "C User",
+                  "width": 180,
+                  "padding": [
+                    8,
+                    6
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "eBaHv",
+                      "name": "V",
+                      "fill": "$Gray Dark",
+                      "content": "Envíos Junio",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "A6UvMX",
+                  "name": "C User",
+                  "width": 100,
+                  "padding": [
+                    8,
+                    6
+                  ],
+                  "justifyContent": "end",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "j6SfW",
+                      "name": "V",
+                      "fill": "$Gray Dark",
+                      "content": "$18,450.00",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "t7aFU",
+                  "name": "C User",
+                  "width": 350,
+                  "padding": [
+                    8,
+                    6
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "R7ljH",
+                      "name": "Status Tag",
+                      "fill": "#c7181817",
+                      "cornerRadius": 20,
+                      "gap": 6,
+                      "padding": [
+                        8,
+                        10
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "dKxTq",
+                          "name": "L",
+                          "fill": "$Negativo",
+                          "content": "X Código de cliente no existe",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "e90sf",
+              "name": "AR 10/06/2026",
+              "width": "fill_container",
+              "stroke": "$Gray Light",
+              "strokeWidth": {
+                "bottom": 1
+              },
+              "strokeAlignment": "inner",
+              "strokeLinejoin": "round",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "jKBJz",
+                  "name": "C Fecha",
+                  "width": 50,
+                  "padding": [
+                    8,
+                    6
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "r2Xglp",
+                      "name": "V",
+                      "fill": "$Dark Text",
+                      "content": "21",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Uvoct",
+                  "name": "C Fecha",
+                  "width": 100,
+                  "padding": [
+                    8,
+                    6
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "jOBW8",
+                      "name": "V",
+                      "fill": "$Dark Text",
+                      "content": "FA-2026-0001",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Amees",
+                  "name": "C Fecha",
+                  "width": 100,
+                  "padding": [
+                    8,
+                    6
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "pwwaZ",
+                      "name": "V",
+                      "fill": "$Dark Text",
+                      "content": "A",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "d1jKV",
+                  "name": "C Fecha",
+                  "width": 100,
+                  "padding": [
+                    8,
+                    6
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "wXFks",
+                      "name": "V",
+                      "fill": "$Dark Text",
+                      "content": "-",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "oJL4q",
+                  "name": "C User",
+                  "width": 200,
+                  "padding": [
+                    8,
+                    6
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "g9TeZ",
+                      "name": "V",
+                      "fill": "$Gray Dark",
+                      "content": "Distribuidora Norte SA",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "u8slsu",
+                  "name": "C User",
+                  "width": 180,
+                  "padding": [
+                    8,
+                    6
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "a7rnN",
+                      "name": "V",
+                      "fill": "$Gray Dark",
+                      "content": "Envíos Junio",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "X9Tio",
+                  "name": "C User",
+                  "width": 100,
+                  "padding": [
+                    8,
+                    6
+                  ],
+                  "justifyContent": "end",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "AMAZ1",
+                      "name": "V",
+                      "fill": "$Gray Dark",
+                      "content": "$18,450.00",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "lZsod",
+                  "name": "C User",
+                  "width": 350,
+                  "padding": [
+                    8,
+                    6
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "xB0fs",
+                      "name": "Status Tag",
+                      "fill": "#f58a0018",
+                      "cornerRadius": 20,
+                      "gap": 6,
+                      "padding": [
+                        8,
+                        10
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "E1Yl6",
+                          "name": "L",
+                          "fill": "#f58a00",
+                          "content": "X Falta código de cliente",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "sWYad",
+              "name": "AR 10/06/2026",
+              "width": "fill_container",
+              "stroke": "$Gray Light",
+              "strokeWidth": {
+                "bottom": 1
+              },
+              "strokeAlignment": "inner",
+              "strokeLinejoin": "round",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "gPyM2",
+                  "name": "C Fecha",
+                  "width": 50,
+                  "padding": [
+                    8,
+                    6
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "js1ot",
+                      "name": "V",
+                      "fill": "$Dark Text",
+                      "content": "22",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "VLaPH",
+                  "name": "C Fecha",
+                  "width": 100,
+                  "padding": [
+                    8,
+                    6
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "g7wmv",
+                      "name": "V",
+                      "fill": "$Dark Text",
+                      "content": "-",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "GIxpR",
+                  "name": "C Fecha",
+                  "width": 100,
+                  "padding": [
+                    8,
+                    6
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "Q4YqQY",
+                      "name": "V",
+                      "fill": "$Dark Text",
+                      "content": "A",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "zz41y",
+                  "name": "C Fecha",
+                  "width": 100,
+                  "padding": [
+                    8,
+                    6
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "CYs1H",
+                      "name": "V",
+                      "fill": "$Dark Text",
+                      "content": "TEST",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "cM1SW",
+                  "name": "C User",
+                  "width": 200,
+                  "padding": [
+                    8,
+                    6
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "AaE5y",
+                      "name": "V",
+                      "fill": "$Gray Dark",
+                      "content": "Distribuidora Norte SA",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "GT33l",
+                  "name": "C User",
+                  "width": 180,
+                  "padding": [
+                    8,
+                    6
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "WSnc8",
+                      "name": "V",
+                      "fill": "$Gray Dark",
+                      "content": "Envíos Junio",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "cN0Qq",
+                  "name": "C User",
+                  "width": 100,
+                  "padding": [
+                    8,
+                    6
+                  ],
+                  "justifyContent": "end",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "J2c2YW",
+                      "name": "V",
+                      "fill": "$Gray Dark",
+                      "content": "$18,450.00",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "O6nqrW",
+                  "name": "C User",
+                  "width": 350,
+                  "padding": [
+                    8,
+                    6
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "p2kLyY",
+                      "name": "Status Tag",
+                      "fill": "#c4277318",
+                      "cornerRadius": 20,
+                      "gap": 6,
+                      "padding": [
+                        8,
+                        10
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "BYHzB",
+                          "name": "L",
+                          "fill": "#c42773ff",
+                          "content": "X El folio está vacío o no es un número válido",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "ADOlT",
+              "name": "AR 10/06/2026",
+              "width": "fill_container",
+              "stroke": "$Gray Light",
+              "strokeWidth": {
+                "bottom": 1
+              },
+              "strokeAlignment": "inner",
+              "strokeLinejoin": "round",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "ugzyC",
+                  "name": "C Fecha",
+                  "width": 50,
+                  "padding": [
+                    8,
+                    6
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "Ln1Sp",
+                      "name": "V",
+                      "fill": "$Dark Text",
+                      "content": "30",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "RRSrZ",
+                  "name": "C Fecha",
+                  "width": 100,
+                  "padding": [
+                    8,
+                    6
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "M9UrIp",
+                      "name": "V",
+                      "fill": "$Dark Text",
+                      "content": "FA-2026-0001",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "bCW5J",
+                  "name": "C Fecha",
+                  "width": 100,
+                  "padding": [
+                    8,
+                    6
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "i75bs",
+                      "name": "V",
+                      "fill": "$Dark Text",
+                      "content": "A",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "fm7BM",
+                  "name": "C Fecha",
+                  "width": 100,
+                  "padding": [
+                    8,
+                    6
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "KjLS5",
+                      "name": "V",
+                      "fill": "$Dark Text",
+                      "content": "TEST",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "MZUyT",
+                  "name": "C User",
+                  "width": 200,
+                  "padding": [
+                    8,
+                    6
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "kKfeg",
+                      "name": "V",
+                      "fill": "$Gray Dark",
+                      "content": "Distribuidora Norte SA",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "zSjGy",
+                  "name": "C User",
+                  "width": 180,
+                  "padding": [
+                    8,
+                    6
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "eEAIP",
+                      "name": "V",
+                      "fill": "$Gray Dark",
+                      "content": "Envíos Junio",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "mDR81",
+                  "name": "C User",
+                  "width": 100,
+                  "padding": [
+                    8,
+                    6
+                  ],
+                  "justifyContent": "end",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "qVA4Q",
+                      "name": "V",
+                      "fill": "$Gray Dark",
+                      "content": "-",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "gFgRi",
+                  "name": "C User",
+                  "width": 350,
+                  "padding": [
+                    8,
+                    6
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "h6swgf",
+                      "name": "Status Tag",
+                      "fill": "#007ef518",
+                      "cornerRadius": 20,
+                      "gap": 6,
+                      "padding": [
+                        8,
+                        10
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "MYQZO",
+                          "name": "L",
+                          "fill": "#007ef5ff",
+                          "content": "X EL Neto está vacío o no es un monto mayor a $0.00",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "ujLEc",
+              "name": "AR 10/06/2026",
+              "width": "fill_container",
+              "stroke": "$Gray Light",
+              "strokeWidth": {
+                "bottom": 1
+              },
+              "strokeAlignment": "inner",
+              "strokeLinejoin": "round",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "DzHUm",
+                  "name": "C Fecha",
+                  "width": 50,
+                  "padding": [
+                    8,
+                    6
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "ucJ9C",
+                      "name": "V",
+                      "fill": "$Dark Text",
+                      "content": "35",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "FHMxf",
+                  "name": "C Fecha",
+                  "width": 100,
+                  "padding": [
+                    8,
+                    6
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "elXFD",
+                      "name": "V",
+                      "fill": "$Dark Text",
+                      "content": "FA-2026-0001",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "czN6C",
+                  "name": "C Fecha",
+                  "width": 100,
+                  "padding": [
+                    8,
+                    6
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "POgD0",
+                      "name": "V",
+                      "fill": "$Dark Text",
+                      "content": "A",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "GVejY",
+                  "name": "C Fecha",
+                  "width": 100,
+                  "padding": [
+                    8,
+                    6
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "qVtAj",
+                      "name": "V",
+                      "fill": "$Dark Text",
+                      "content": "TEST",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "PgoqW",
+                  "name": "C User",
+                  "width": 200,
+                  "padding": [
+                    8,
+                    6
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "Ib0VC",
+                      "name": "V",
+                      "fill": "$Gray Dark",
+                      "content": "Distribuidora Norte SA",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "o0HA6W",
+                  "name": "C User",
+                  "width": 180,
+                  "padding": [
+                    8,
+                    6
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "VZC5t",
+                      "name": "V",
+                      "fill": "$Gray Dark",
+                      "content": "Envíos Junio",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "wRqQA",
+                  "name": "C User",
+                  "width": 100,
+                  "padding": [
+                    8,
+                    6
+                  ],
+                  "justifyContent": "end",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "Ycnuu",
+                      "name": "V",
+                      "fill": "$Gray Dark",
+                      "content": "$18,450.00",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "X8VBx",
+                  "name": "C User",
+                  "width": 350,
+                  "padding": [
+                    8,
+                    6
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "Xivip",
+                      "name": "Status Tag",
+                      "fill": "#128e0418",
+                      "cornerRadius": 20,
+                      "gap": 6,
+                      "padding": [
+                        8,
+                        10
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "Q7U6R",
+                          "name": "L",
+                          "fill": "#128f04ff",
+                          "content": "X La fecha de registro está vacía o no es válida",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "H38G7n",
+              "name": "AR 10/06/2026",
+              "width": "fill_container",
+              "stroke": "$Gray Light",
+              "strokeWidth": {
+                "bottom": 1
+              },
+              "strokeAlignment": "inner",
+              "strokeLinejoin": "round",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "IoVfL",
+                  "name": "C Fecha",
+                  "width": 50,
+                  "padding": [
+                    8,
+                    6
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "zMpNa",
+                      "name": "V",
+                      "fill": "$Dark Text",
+                      "content": "36",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "NMsMB",
+                  "name": "C Fecha",
+                  "width": 100,
+                  "padding": [
+                    8,
+                    6
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "ZA7Kt",
+                      "name": "V",
+                      "fill": "$Dark Text",
+                      "content": "FA-2026-0001",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "j5Q3Mx",
+                  "name": "C Fecha",
+                  "width": 100,
+                  "padding": [
+                    8,
+                    6
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "lyAoV",
+                      "name": "V",
+                      "fill": "$Dark Text",
+                      "content": "A",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "WkI4j",
+                  "name": "C Fecha",
+                  "width": 100,
+                  "padding": [
+                    8,
+                    6
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "oNZdc",
+                      "name": "V",
+                      "fill": "$Dark Text",
+                      "content": "TEST",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "rkNll",
+                  "name": "C User",
+                  "width": 200,
+                  "padding": [
+                    8,
+                    6
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "JMUsp",
+                      "name": "V",
+                      "fill": "$Gray Dark",
+                      "content": "Distribuidora Norte SA",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "NGMLm",
+                  "name": "C User",
+                  "width": 180,
+                  "padding": [
+                    8,
+                    6
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "palEy",
+                      "name": "V",
+                      "fill": "$Gray Dark",
+                      "content": "-",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "ljcwy",
+                  "name": "C User",
+                  "width": 100,
+                  "padding": [
+                    8,
+                    6
+                  ],
+                  "justifyContent": "end",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "fy0Hi",
+                      "name": "V",
+                      "fill": "$Gray Dark",
+                      "content": "$18,450.00",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "nN7O5",
+                  "name": "C User",
+                  "width": 350,
+                  "padding": [
+                    8,
+                    6
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "Y2XFZq",
+                      "name": "Status Tag",
+                      "fill": "#06888f18",
+                      "cornerRadius": 20,
+                      "gap": 6,
+                      "padding": [
+                        8,
+                        10
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "z2FA1",
+                          "name": "L",
+                          "fill": "#06888fff",
+                          "content": "X La Referencia (Concepto) está vacía",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "600"
+                        }
+                      ]
                     }
                   ]
                 }
@@ -62149,7 +64324,7 @@
                   "type": "frame",
                   "id": "HoShS",
                   "name": "C Fecha",
-                  "width": 120,
+                  "width": 50,
                   "padding": [
                     8,
                     6
@@ -62161,7 +64336,7 @@
                       "id": "dwWt0",
                       "name": "V",
                       "fill": "$Dark Text",
-                      "content": "10/Jun/2026",
+                      "content": "37",
                       "fontFamily": "Inter",
                       "fontSize": 13,
                       "fontWeight": "normal"
@@ -62208,6 +64383,29 @@
                       "name": "V",
                       "fill": "$Dark Text",
                       "content": "A",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "gNzBz",
+                  "name": "C Fecha",
+                  "width": 100,
+                  "padding": [
+                    8,
+                    6
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "i2aFB",
+                      "name": "V",
+                      "fill": "$Dark Text",
+                      "content": "TEST",
                       "fontFamily": "Inter",
                       "fontSize": 13,
                       "fontWeight": "normal"
@@ -62288,103 +64486,7 @@
                   "type": "frame",
                   "id": "IBqnv",
                   "name": "C User",
-                  "width": 100,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "justifyContent": "end",
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "FN4Kx",
-                      "name": "V",
-                      "fill": "$Gray Dark",
-                      "content": "$0.00",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "nQc9y",
-                  "name": "C Monto",
-                  "width": 120,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "justifyContent": "end",
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "CZBRm",
-                      "name": "V",
-                      "fill": "$Dark Text",
-                      "content": "$21,402.00",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "600"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "pMkRq",
-                  "name": "C User",
-                  "width": 100,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "justifyContent": "end",
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "cU0BS",
-                      "name": "V",
-                      "fill": "$Gray Dark",
-                      "content": "$21,402.00",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "rWJAj",
-                  "name": "C User",
-                  "width": 100,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "justifyContent": "end",
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "NXhML",
-                      "name": "V",
-                      "fill": "$Gray Dark",
-                      "content": "$0.00",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "iXUkK",
-                  "name": "C User",
-                  "width": 100,
+                  "width": 350,
                   "padding": [
                     8,
                     6
@@ -62392,14 +64494,29 @@
                   "alignItems": "center",
                   "children": [
                     {
-                      "type": "text",
-                      "id": "O7Wwq",
-                      "name": "V",
-                      "fill": "$Gray Dark",
-                      "content": "25/Jun/2026",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal"
+                      "type": "frame",
+                      "id": "ZNEoy",
+                      "name": "Status Tag",
+                      "fill": "#c7a00417",
+                      "cornerRadius": 20,
+                      "gap": 6,
+                      "padding": [
+                        8,
+                        10
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "kGLBA",
+                          "name": "L",
+                          "fill": "#c7a004",
+                          "content": "X Folio ya existe",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "600"
+                        }
+                      ]
                     }
                   ]
                 }
@@ -62407,7 +64524,7 @@
             },
             {
               "type": "frame",
-              "id": "yXxSy",
+              "id": "FqlkA",
               "name": "AR 10/06/2026",
               "width": "fill_container",
               "stroke": "$Gray Light",
@@ -62420,9 +64537,9 @@
               "children": [
                 {
                   "type": "frame",
-                  "id": "Kwkr8",
+                  "id": "WshRk",
                   "name": "C Fecha",
-                  "width": 120,
+                  "width": 50,
                   "padding": [
                     8,
                     6
@@ -62431,10 +64548,10 @@
                   "children": [
                     {
                       "type": "text",
-                      "id": "H7mI9",
+                      "id": "V1Ialq",
                       "name": "V",
                       "fill": "$Dark Text",
-                      "content": "10/Jun/2026",
+                      "content": "50",
                       "fontFamily": "Inter",
                       "fontSize": 13,
                       "fontWeight": "normal"
@@ -62443,7 +64560,7 @@
                 },
                 {
                   "type": "frame",
-                  "id": "FJfPX",
+                  "id": "KDavD",
                   "name": "C Fecha",
                   "width": 100,
                   "padding": [
@@ -62454,10 +64571,10 @@
                   "children": [
                     {
                       "type": "text",
-                      "id": "MxZzk",
+                      "id": "HLjcy",
                       "name": "V",
                       "fill": "$Dark Text",
-                      "content": "FA-2026-0002",
+                      "content": "FA-2026-0001",
                       "fontFamily": "Inter",
                       "fontSize": 13,
                       "fontWeight": "500"
@@ -62466,7 +64583,7 @@
                 },
                 {
                   "type": "frame",
-                  "id": "s4qGsV",
+                  "id": "OZ6d0",
                   "name": "C Fecha",
                   "width": 100,
                   "padding": [
@@ -62477,7 +64594,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "id": "zer1R",
+                      "id": "ZGJ37",
                       "name": "V",
                       "fill": "$Dark Text",
                       "content": "A",
@@ -62489,7 +64606,30 @@
                 },
                 {
                   "type": "frame",
-                  "id": "bDINQ",
+                  "id": "Y7Qsl",
+                  "name": "C Fecha",
+                  "width": 100,
+                  "padding": [
+                    8,
+                    6
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "d7kZyu",
+                      "name": "V",
+                      "fill": "$Dark Text",
+                      "content": "TEST",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "RI5Ho",
                   "name": "C User",
                   "width": 200,
                   "padding": [
@@ -62500,7 +64640,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "id": "lPvko",
+                      "id": "weygL",
                       "name": "V",
                       "fill": "$Gray Dark",
                       "content": "Distribuidora Norte SA",
@@ -62512,7 +64652,7 @@
                 },
                 {
                   "type": "frame",
-                  "id": "hgXAu",
+                  "id": "ghJdR",
                   "name": "C User",
                   "width": 180,
                   "padding": [
@@ -62523,7 +64663,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "id": "O4soR",
+                      "id": "DKvnH",
                       "name": "V",
                       "fill": "$Gray Dark",
                       "content": "Envíos Junio",
@@ -62535,7 +64675,7 @@
                 },
                 {
                   "type": "frame",
-                  "id": "cwH1M",
+                  "id": "e1GZN",
                   "name": "C User",
                   "width": 100,
                   "padding": [
@@ -62547,7 +64687,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "id": "i5uPo",
+                      "id": "THTDZ",
                       "name": "V",
                       "fill": "$Gray Dark",
                       "content": "$18,450.00",
@@ -62559,2304 +64699,39 @@
                 },
                 {
                   "type": "frame",
-                  "id": "MFD03",
+                  "id": "oqTs3",
                   "name": "C User",
-                  "width": 100,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "justifyContent": "end",
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "RlZ10",
-                      "name": "V",
-                      "fill": "$Gray Dark",
-                      "content": "$0.00",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "pUNzV",
-                  "name": "C Monto",
-                  "width": 120,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "justifyContent": "end",
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "dHvoZ",
-                      "name": "V",
-                      "fill": "$Dark Text",
-                      "content": "$21,402.00",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "600"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "yGPHt",
-                  "name": "C User",
-                  "width": 100,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "justifyContent": "end",
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "J2G3GT",
-                      "name": "V",
-                      "fill": "$Gray Dark",
-                      "content": "$21,402.00",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "KAe0p",
-                  "name": "C User",
-                  "width": 100,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "justifyContent": "end",
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "OBeNi",
-                      "name": "V",
-                      "fill": "$Gray Dark",
-                      "content": "$0.00",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "eltwc",
-                  "name": "C User",
-                  "width": 100,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "K0QwUy",
-                      "name": "V",
-                      "fill": "$Gray Dark",
-                      "content": "25/Jun/2026",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal"
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "frame",
-              "id": "tWmQK",
-              "name": "AR 10/06/2026",
-              "width": "fill_container",
-              "stroke": "$Gray Light",
-              "strokeWidth": {
-                "bottom": 1
-              },
-              "strokeAlignment": "inner",
-              "strokeLinejoin": "round",
-              "alignItems": "center",
-              "children": [
-                {
-                  "type": "frame",
-                  "id": "RZx9E",
-                  "name": "C Fecha",
-                  "width": 120,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "lb51k",
-                      "name": "V",
-                      "fill": "$Dark Text",
-                      "content": "10/Jun/2026",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "Dxs7W",
-                  "name": "C Fecha",
-                  "width": 100,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "aufig",
-                      "name": "V",
-                      "fill": "$Dark Text",
-                      "content": "FA-2026-0003",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "500"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "KQ1hI",
-                  "name": "C Fecha",
-                  "width": 100,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "j9V2B",
-                      "name": "V",
-                      "fill": "$Dark Text",
-                      "content": "A",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "xeOmG",
-                  "name": "C User",
-                  "width": 200,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "a3yXP",
-                      "name": "V",
-                      "fill": "$Gray Dark",
-                      "content": "Distribuidora Norte SA",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "oXViV",
-                  "name": "C User",
-                  "width": 180,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "zfh46",
-                      "name": "V",
-                      "fill": "$Gray Dark",
-                      "content": "Envíos Junio",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "n12u1u",
-                  "name": "C User",
-                  "width": 100,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "justifyContent": "end",
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "w8mXNK",
-                      "name": "V",
-                      "fill": "$Gray Dark",
-                      "content": "$18,450.00",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "nMvhl",
-                  "name": "C User",
-                  "width": 100,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "justifyContent": "end",
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "XgvqA",
-                      "name": "V",
-                      "fill": "$Gray Dark",
-                      "content": "$0.00",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "zYyu0",
-                  "name": "C Monto",
-                  "width": 120,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "justifyContent": "end",
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "J5mslq",
-                      "name": "V",
-                      "fill": "$Dark Text",
-                      "content": "$21,402.00",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "600"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "X5JQl",
-                  "name": "C User",
-                  "width": 100,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "justifyContent": "end",
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "vxG79",
-                      "name": "V",
-                      "fill": "$Gray Dark",
-                      "content": "$21,402.00",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "K8Pde",
-                  "name": "C User",
-                  "width": 100,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "justifyContent": "end",
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "TQVKO",
-                      "name": "V",
-                      "fill": "$Gray Dark",
-                      "content": "$0.00",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "yxCj8",
-                  "name": "C User",
-                  "width": 100,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "m7bqV",
-                      "name": "V",
-                      "fill": "$Gray Dark",
-                      "content": "25/Jun/2026",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal"
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "frame",
-              "id": "e537fj",
-              "name": "AR 10/06/2026",
-              "width": "fill_container",
-              "stroke": "$Gray Light",
-              "strokeWidth": {
-                "bottom": 1
-              },
-              "strokeAlignment": "inner",
-              "strokeLinejoin": "round",
-              "alignItems": "center",
-              "children": [
-                {
-                  "type": "frame",
-                  "id": "F3GYf",
-                  "name": "C Fecha",
-                  "width": 120,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "jfhTj",
-                      "name": "V",
-                      "fill": "$Dark Text",
-                      "content": "10/Jun/2026",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "AglGT",
-                  "name": "C Fecha",
-                  "width": 100,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "BYybG",
-                      "name": "V",
-                      "fill": "$Dark Text",
-                      "content": "FA-2026-0004",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "500"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "zEJdP",
-                  "name": "C Fecha",
-                  "width": 100,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "mg1Ks",
-                      "name": "V",
-                      "fill": "$Dark Text",
-                      "content": "A",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "i7twJ",
-                  "name": "C User",
-                  "width": 200,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "j7vTJp",
-                      "name": "V",
-                      "fill": "$Gray Dark",
-                      "content": "Distribuidora Norte SA",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "D8rKel",
-                  "name": "C User",
-                  "width": 180,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "VqvkT",
-                      "name": "V",
-                      "fill": "$Gray Dark",
-                      "content": "Envíos Junio",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "w1UFCd",
-                  "name": "C User",
-                  "width": 100,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "justifyContent": "end",
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "b5PAV",
-                      "name": "V",
-                      "fill": "$Gray Dark",
-                      "content": "$18,450.00",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "DFkri",
-                  "name": "C User",
-                  "width": 100,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "justifyContent": "end",
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "NaJ2B",
-                      "name": "V",
-                      "fill": "$Gray Dark",
-                      "content": "$0.00",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "NbH57",
-                  "name": "C Monto",
-                  "width": 120,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "justifyContent": "end",
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "N1NCrM",
-                      "name": "V",
-                      "fill": "$Dark Text",
-                      "content": "$21,402.00",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "600"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "x4LcCT",
-                  "name": "C User",
-                  "width": 100,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "justifyContent": "end",
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "ilURQ",
-                      "name": "V",
-                      "fill": "$Gray Dark",
-                      "content": "$21,402.00",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "Xdip0",
-                  "name": "C User",
-                  "width": 100,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "justifyContent": "end",
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "WXj2a",
-                      "name": "V",
-                      "fill": "$Gray Dark",
-                      "content": "$0.00",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "q9NA5u",
-                  "name": "C User",
-                  "width": 100,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "zk004",
-                      "name": "V",
-                      "fill": "$Gray Dark",
-                      "content": "25/Jun/2026",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal"
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "frame",
-              "id": "i4LWFe",
-              "name": "AR 10/06/2026",
-              "width": "fill_container",
-              "stroke": "$Gray Light",
-              "strokeWidth": {
-                "bottom": 1
-              },
-              "strokeAlignment": "inner",
-              "strokeLinejoin": "round",
-              "alignItems": "center",
-              "children": [
-                {
-                  "type": "frame",
-                  "id": "pnWmu",
-                  "name": "C Fecha",
-                  "width": 120,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "tE99b",
-                      "name": "V",
-                      "fill": "$Dark Text",
-                      "content": "10/Jun/2026",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "EjDFf",
-                  "name": "C Fecha",
-                  "width": 100,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "xa37V",
-                      "name": "V",
-                      "fill": "$Dark Text",
-                      "content": "FA-2026-0005",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "500"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "y7Tv8",
-                  "name": "C Fecha",
-                  "width": 100,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "ryOCS",
-                      "name": "V",
-                      "fill": "$Dark Text",
-                      "content": "A",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "rcVv3",
-                  "name": "C User",
-                  "width": 200,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "qNp2b",
-                      "name": "V",
-                      "fill": "$Gray Dark",
-                      "content": "Distribuidora Norte SA",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "pnz2V",
-                  "name": "C User",
-                  "width": 180,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "jGWk3",
-                      "name": "V",
-                      "fill": "$Gray Dark",
-                      "content": "Envíos Junio",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "B9Dxh",
-                  "name": "C User",
-                  "width": 100,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "justifyContent": "end",
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "GhcIJ",
-                      "name": "V",
-                      "fill": "$Gray Dark",
-                      "content": "$18,450.00",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "mRKeQ",
-                  "name": "C User",
-                  "width": 100,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "justifyContent": "end",
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "SCQHR",
-                      "name": "V",
-                      "fill": "$Gray Dark",
-                      "content": "$0.00",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "MYxnv",
-                  "name": "C Monto",
-                  "width": 120,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "justifyContent": "end",
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "vbWsi",
-                      "name": "V",
-                      "fill": "$Dark Text",
-                      "content": "$21,402.00",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "600"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "TAaA2",
-                  "name": "C User",
-                  "width": 100,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "justifyContent": "end",
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "GI44P",
-                      "name": "V",
-                      "fill": "$Gray Dark",
-                      "content": "$21,402.00",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "B3G46",
-                  "name": "C User",
-                  "width": 100,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "justifyContent": "end",
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "hDWdr",
-                      "name": "V",
-                      "fill": "$Gray Dark",
-                      "content": "$0.00",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "oe90m",
-                  "name": "C User",
-                  "width": 100,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "hPx79",
-                      "name": "V",
-                      "fill": "$Gray Dark",
-                      "content": "25/Jun/2026",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal"
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "frame",
-              "id": "O8ZpX",
-              "name": "AR 10/06/2026",
-              "width": "fill_container",
-              "stroke": "$Gray Light",
-              "strokeWidth": {
-                "bottom": 1
-              },
-              "strokeAlignment": "inner",
-              "strokeLinejoin": "round",
-              "alignItems": "center",
-              "children": [
-                {
-                  "type": "frame",
-                  "id": "OwxNg",
-                  "name": "C Fecha",
-                  "width": 120,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "D24WFY",
-                      "name": "V",
-                      "fill": "$Dark Text",
-                      "content": "10/Jun/2026",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "K87u8r",
-                  "name": "C Fecha",
-                  "width": 100,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "aVkdj",
-                      "name": "V",
-                      "fill": "$Dark Text",
-                      "content": "FA-2026-0006",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "500"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "PdT5u",
-                  "name": "C Fecha",
-                  "width": 100,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "MHWK5",
-                      "name": "V",
-                      "fill": "$Dark Text",
-                      "content": "A",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "QxYvT",
-                  "name": "C User",
-                  "width": 200,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "ljASA",
-                      "name": "V",
-                      "fill": "$Gray Dark",
-                      "content": "Distribuidora Norte SA",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "W3oqMn",
-                  "name": "C User",
-                  "width": 180,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "DWcLo",
-                      "name": "V",
-                      "fill": "$Gray Dark",
-                      "content": "Envíos Junio",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "UIqzE",
-                  "name": "C User",
-                  "width": 100,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "justifyContent": "end",
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "fZOFG",
-                      "name": "V",
-                      "fill": "$Gray Dark",
-                      "content": "$18,450.00",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "oJ67M",
-                  "name": "C User",
-                  "width": 100,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "justifyContent": "end",
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "t3TGL",
-                      "name": "V",
-                      "fill": "$Gray Dark",
-                      "content": "$0.00",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "u2baTB",
-                  "name": "C Monto",
-                  "width": 120,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "justifyContent": "end",
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "r1uOm9",
-                      "name": "V",
-                      "fill": "$Dark Text",
-                      "content": "$21,402.00",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "600"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "qxo3R",
-                  "name": "C User",
-                  "width": 100,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "justifyContent": "end",
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "Ukfef",
-                      "name": "V",
-                      "fill": "$Gray Dark",
-                      "content": "$21,402.00",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "bNwc2",
-                  "name": "C User",
-                  "width": 100,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "justifyContent": "end",
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "nt003",
-                      "name": "V",
-                      "fill": "$Gray Dark",
-                      "content": "$0.00",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "dcoFg",
-                  "name": "C User",
-                  "width": 100,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "u4rivx",
-                      "name": "V",
-                      "fill": "$Gray Dark",
-                      "content": "25/Jun/2026",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal"
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "frame",
-              "id": "Ur9BO",
-              "name": "AR 10/06/2026",
-              "width": "fill_container",
-              "stroke": "$Gray Light",
-              "strokeWidth": {
-                "bottom": 1
-              },
-              "strokeAlignment": "inner",
-              "strokeLinejoin": "round",
-              "alignItems": "center",
-              "children": [
-                {
-                  "type": "frame",
-                  "id": "Gkz7j",
-                  "name": "C Fecha",
-                  "width": 120,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "X80qZ",
-                      "name": "V",
-                      "fill": "$Dark Text",
-                      "content": "10/Jun/2026",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "y5Uz1r",
-                  "name": "C Fecha",
-                  "width": 100,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "jadB3",
-                      "name": "V",
-                      "fill": "$Dark Text",
-                      "content": "FA-2026-0007",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "500"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "MkaBx",
-                  "name": "C Fecha",
-                  "width": 100,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "TJNHd",
-                      "name": "V",
-                      "fill": "$Dark Text",
-                      "content": "A",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "c9UInm",
-                  "name": "C User",
-                  "width": 200,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "h4o25",
-                      "name": "V",
-                      "fill": "$Gray Dark",
-                      "content": "Distribuidora Norte SA",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "ULrnX",
-                  "name": "C User",
-                  "width": 180,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "PPuiQ",
-                      "name": "V",
-                      "fill": "$Gray Dark",
-                      "content": "Envíos Junio",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "lQ68O",
-                  "name": "C User",
-                  "width": 100,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "justifyContent": "end",
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "ktaPC",
-                      "name": "V",
-                      "fill": "$Gray Dark",
-                      "content": "$18,450.00",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "G3i0z7",
-                  "name": "C User",
-                  "width": 100,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "justifyContent": "end",
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "S9Xrh2",
-                      "name": "V",
-                      "fill": "$Gray Dark",
-                      "content": "$0.00",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "vWh9h",
-                  "name": "C Monto",
-                  "width": 120,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "justifyContent": "end",
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "hqvwQ",
-                      "name": "V",
-                      "fill": "$Dark Text",
-                      "content": "$21,402.00",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "600"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "V4iIuY",
-                  "name": "C User",
-                  "width": 100,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "justifyContent": "end",
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "k0sSz7",
-                      "name": "V",
-                      "fill": "$Gray Dark",
-                      "content": "$21,402.00",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "xokTC",
-                  "name": "C User",
-                  "width": 100,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "justifyContent": "end",
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "vO0Vk",
-                      "name": "V",
-                      "fill": "$Gray Dark",
-                      "content": "$0.00",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "DyNgr",
-                  "name": "C User",
-                  "width": 100,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "Q3vGqy",
-                      "name": "V",
-                      "fill": "$Gray Dark",
-                      "content": "25/Jun/2026",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal"
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "frame",
-              "id": "qbDHH",
-              "name": "AR 10/06/2026",
-              "width": "fill_container",
-              "stroke": "$Gray Light",
-              "strokeWidth": {
-                "bottom": 1
-              },
-              "strokeAlignment": "inner",
-              "strokeLinejoin": "round",
-              "alignItems": "center",
-              "children": [
-                {
-                  "type": "frame",
-                  "id": "i0m0ZD",
-                  "name": "C Fecha",
-                  "width": 120,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "xCP23",
-                      "name": "V",
-                      "fill": "$Dark Text",
-                      "content": "10/Jun/2026",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "necqJ",
-                  "name": "C Fecha",
-                  "width": 100,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "qea04",
-                      "name": "V",
-                      "fill": "$Dark Text",
-                      "content": "FA-2026-0008",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "500"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "ypyqQ",
-                  "name": "C Fecha",
-                  "width": 100,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "rVwnN",
-                      "name": "V",
-                      "fill": "$Dark Text",
-                      "content": "A",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "XaJ6M",
-                  "name": "C User",
-                  "width": 200,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "noMLS",
-                      "name": "V",
-                      "fill": "$Gray Dark",
-                      "content": "Distribuidora Norte SA",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "PiiVO",
-                  "name": "C User",
-                  "width": 180,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "gYb6c",
-                      "name": "V",
-                      "fill": "$Gray Dark",
-                      "content": "Envíos Junio",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "UG47e",
-                  "name": "C User",
-                  "width": 100,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "justifyContent": "end",
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "EKfoX",
-                      "name": "V",
-                      "fill": "$Gray Dark",
-                      "content": "$18,450.00",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "IcGCc",
-                  "name": "C User",
-                  "width": 100,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "justifyContent": "end",
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "FqkDl",
-                      "name": "V",
-                      "fill": "$Gray Dark",
-                      "content": "$0.00",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "VT9f0",
-                  "name": "C Monto",
-                  "width": 120,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "justifyContent": "end",
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "CeA4D",
-                      "name": "V",
-                      "fill": "$Dark Text",
-                      "content": "$21,402.00",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "600"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "D4bZr",
-                  "name": "C User",
-                  "width": 100,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "justifyContent": "end",
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "E3UsI",
-                      "name": "V",
-                      "fill": "$Gray Dark",
-                      "content": "$21,402.00",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "cd4GN",
-                  "name": "C User",
-                  "width": 100,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "justifyContent": "end",
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "G2ROl",
-                      "name": "V",
-                      "fill": "$Gray Dark",
-                      "content": "$0.00",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "g7h6f7",
-                  "name": "C User",
-                  "width": 100,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "sjfuh",
-                      "name": "V",
-                      "fill": "$Gray Dark",
-                      "content": "25/Jun/2026",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal"
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "frame",
-              "id": "sswVX",
-              "name": "AR 10/06/2026",
-              "width": "fill_container",
-              "stroke": "$Gray Light",
-              "strokeWidth": {
-                "bottom": 1
-              },
-              "strokeAlignment": "inner",
-              "strokeLinejoin": "round",
-              "alignItems": "center",
-              "children": [
-                {
-                  "type": "frame",
-                  "id": "Ebyo4",
-                  "name": "C Fecha",
-                  "width": 120,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "R0eMAg",
-                      "name": "V",
-                      "fill": "$Dark Text",
-                      "content": "10/Jun/2026",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "CUeYt",
-                  "name": "C Fecha",
-                  "width": 100,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "TwvGY",
-                      "name": "V",
-                      "fill": "$Dark Text",
-                      "content": "FA-2026-0009",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "500"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "L6T0Sk",
-                  "name": "C Fecha",
-                  "width": 100,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "sX4AM",
-                      "name": "V",
-                      "fill": "$Dark Text",
-                      "content": "A",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "h6MdXf",
-                  "name": "C User",
-                  "width": 200,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "RZUPc",
-                      "name": "V",
-                      "fill": "$Gray Dark",
-                      "content": "Distribuidora Norte SA",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "xKeoU",
-                  "name": "C User",
-                  "width": 180,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "ScUBi",
-                      "name": "V",
-                      "fill": "$Gray Dark",
-                      "content": "Envíos Junio",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "qNgY3",
-                  "name": "C User",
-                  "width": 100,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "justifyContent": "end",
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "J38uAT",
-                      "name": "V",
-                      "fill": "$Gray Dark",
-                      "content": "$18,450.00",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "xxEXC",
-                  "name": "C User",
-                  "width": 100,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "justifyContent": "end",
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "GtXD0",
-                      "name": "V",
-                      "fill": "$Gray Dark",
-                      "content": "$0.00",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "b5k3sf",
-                  "name": "C Monto",
-                  "width": 120,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "justifyContent": "end",
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "bC5WN",
-                      "name": "V",
-                      "fill": "$Dark Text",
-                      "content": "$21,402.00",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "600"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "mxzCp",
-                  "name": "C User",
-                  "width": 100,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "justifyContent": "end",
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "Tbw4v",
-                      "name": "V",
-                      "fill": "$Gray Dark",
-                      "content": "$21,402.00",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "EVgm0",
-                  "name": "C User",
-                  "width": 100,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "justifyContent": "end",
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "X57n6",
-                      "name": "V",
-                      "fill": "$Gray Dark",
-                      "content": "$0.00",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "rriGS",
-                  "name": "C User",
-                  "width": 100,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "q4KAj",
-                      "name": "V",
-                      "fill": "$Gray Dark",
-                      "content": "25/Jun/2026",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal"
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "frame",
-              "id": "P1SqUo",
-              "name": "AR 10/06/2026",
-              "width": "fill_container",
-              "stroke": "$Gray Light",
-              "strokeWidth": {
-                "bottom": 1
-              },
-              "strokeAlignment": "inner",
-              "strokeLinejoin": "round",
-              "alignItems": "center",
-              "children": [
-                {
-                  "type": "frame",
-                  "id": "mwR87",
-                  "name": "C Fecha",
-                  "width": 120,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "D164Ub",
-                      "name": "V",
-                      "fill": "$Dark Text",
-                      "content": "10/Jun/2026",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "SNZY7",
-                  "name": "C Fecha",
-                  "width": 100,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "zmKAT",
-                      "name": "V",
-                      "fill": "$Dark Text",
-                      "content": "FA-2026-0010",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "500"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "ES48w",
-                  "name": "C Fecha",
-                  "width": 100,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "vJU7q",
-                      "name": "V",
-                      "fill": "$Dark Text",
-                      "content": "A",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "D5SUdu",
-                  "name": "C User",
-                  "width": 200,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "zQ6mw",
-                      "name": "V",
-                      "fill": "$Gray Dark",
-                      "content": "Distribuidora Norte SA",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "E41SF3",
-                  "name": "C User",
-                  "width": 180,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "A7g4b",
-                      "name": "V",
-                      "fill": "$Gray Dark",
-                      "content": "Envíos Junio",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "y70Fxw",
-                  "name": "C User",
-                  "width": 100,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "justifyContent": "end",
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "PosRv",
-                      "name": "V",
-                      "fill": "$Gray Dark",
-                      "content": "$18,450.00",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "SLDSc",
-                  "name": "C User",
-                  "width": 100,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "justifyContent": "end",
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "ZXWpY",
-                      "name": "V",
-                      "fill": "$Gray Dark",
-                      "content": "$0.00",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "mTFBj",
-                  "name": "C Monto",
-                  "width": 120,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "justifyContent": "end",
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "l7pqi6",
-                      "name": "V",
-                      "fill": "$Dark Text",
-                      "content": "$21,402.00",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "600"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "f2fXQl",
-                  "name": "C User",
-                  "width": 100,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "justifyContent": "end",
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "LYBjd",
-                      "name": "V",
-                      "fill": "$Gray Dark",
-                      "content": "$21,402.00",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "Y1yamH",
-                  "name": "C User",
-                  "width": 100,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "justifyContent": "end",
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "y4KsD",
-                      "name": "V",
-                      "fill": "$Gray Dark",
-                      "content": "$0.00",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "zSV2I",
-                  "name": "C User",
-                  "width": 100,
-                  "padding": [
-                    8,
-                    6
-                  ],
-                  "alignItems": "center",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "XgS7H",
-                      "name": "V",
-                      "fill": "$Gray Dark",
-                      "content": "25/Jun/2026",
-                      "fontFamily": "Inter",
-                      "fontSize": 13,
-                      "fontWeight": "normal"
+                  "width": 350,
+                  "padding": [
+                    8,
+                    6
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "JdP6K",
+                      "name": "Status Tag",
+                      "fill": "#d9d9d965",
+                      "cornerRadius": 20,
+                      "gap": 6,
+                      "padding": [
+                        8,
+                        10
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "o26CKx",
+                          "name": "L",
+                          "fill": "$Gray Dark",
+                          "content": "X La fecha de vencimiento no es válida",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "600"
+                        }
+                      ]
                     }
                   ]
                 }
@@ -65110,6 +64985,16 @@
                   "fontWeight": "normal"
                 }
               ]
+            },
+            {
+              "type": "text",
+              "id": "pUJj4",
+              "name": "Upload Text",
+              "fill": "$Gray Dark",
+              "content": "Formato .xlsx - hasta 500 facturas por archivo",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal"
             }
           ]
         },
@@ -90642,6 +90527,16 @@
                           "justifyContent": "center",
                           "alignItems": "center",
                           "children": [
+                            {
+                              "type": "icon",
+                              "id": "MBRqm",
+                              "name": "I",
+                              "width": 16,
+                              "height": 16,
+                              "icon": "upload",
+                              "library": "lucide",
+                              "fill": "$White"
+                            },
                             {
                               "type": "text",
                               "id": "dz0d8",
